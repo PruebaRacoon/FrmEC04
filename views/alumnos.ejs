@@ -56,22 +56,22 @@
     <table class="table my-5">
       <thead class="table-dark">
         <tr>
-          <td>Código</td>
           <td>Nombres</td>
           <td>Apellidos</td>
           <td>DNI</td>
+          <td>Número de celular</td>
           <td>Carrera</td>
-          <td>Ciclo</td>
+          <td>NOTA FINAL</td>
           <td>Acciones</td>
         </tr>
       </thead>
       <tbody>
         <% alumnos.forEach(function (alumno) { %>
           <tr>
-            <td><%= alumno.codigo %></td>
             <td><%= alumno.nombres %></td>
             <td><%= alumno.apellidos %></td>
             <td><%= alumno.dni %></td>
+            <td><%= alumno.codigo %></td>
             <td><%= alumno.carrera %></td>
             <td><%= alumno.ciclo %></td>
             <td>
